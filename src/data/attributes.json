@@ -1,0 +1,92 @@
+{
+	"attributes": [
+		{
+			"key": "systemName",
+			"sysIndexKey": "SYSTEM_NAME",
+			"name": "System Name",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "customer_id",
+			"sysIndexKey": "REF_ID",
+			"name": "Customer Code",
+			"dataType": "number",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "phone",
+			"sysIndexKey": "PHONE",
+			"name": "Phone Number",
+			"dataType": "number",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "email",
+			"sysIndexKey": "EMAIL",
+			"name": "Email",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "name",
+			"sysIndexKey": "FULL_NAME",
+			"name": "Name",
+			"dataType": "bool",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "firstName",
+			"sysIndexKey": "FIRST_NAME",
+			"name": "First Name",
+			"dataType": "time",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "lastName",
+			"sysIndexKey": "LAST_NAME",
+			"name": "Last Name",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "middleName",
+			"sysIndexKey": "MIDDLE_NAME",
+			"name": "Middle Name",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "group",
+			"sysIndexKey": "CUST_GROUP",
+			"name": "Customer Group",
+			"dataType": "string",
+			"refType": "CustomerGroup",
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "gcid",
+			"sysIndexKey": "GCID",
+			"name": "Google Cid",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		},
+		{
+			"key": "fbpsid",
+			"sysIndexKey": "FBPSID",
+			"name": "FB Psid",
+			"dataType": "string",
+			"refType": null,
+			"ctxMasterDataRef": null
+		}
+	]
+}
